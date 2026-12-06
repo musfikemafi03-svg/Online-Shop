@@ -1,0 +1,6 @@
+{
+  "name": "BongoCart",
+  "description": "Modern Bangladesh online store for curated Gadgets and Clothing with instant WhatsApp checkout, bilingual Bengali/English experience, owner admin panel, and an interactive 3D cartoon mascot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
